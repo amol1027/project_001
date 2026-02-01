@@ -1,0 +1,42 @@
+# Node modules
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build outputs
+backend/node_modules/
+VinAgency/node_modules/
+VinAgency/android/app/build/
+VinAgency/android/.gradle/
+VinAgency/android/build/
+VinAgency/ios/Pods/
+VinAgency/ios/build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Expo
+.expo/
+.expo-shared/
+dist/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+
+# Package manager
+package-lock.json
+yarn.lock
